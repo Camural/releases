@@ -6,8 +6,10 @@ when something happens. On Windows it lives in the tray; on the Mac, in the menu
 from your own console to your computer and stops there. No account, no cloud relay, no telemetry,
 no crash reporting, nothing to subscribe to.
 
-$14.99 once, with a 14-day trial that needs no card. Everything about the product, including the
-purchase page, is at [camural.com](https://camural.com).
+One camera window, alerts and the alert history are free and stay free after the 14-day trial.
+More camera windows, the camera wall and PTZ control are $14.99 once. The trial needs no card and
+no account. Everything about the product, including the purchase page, is at
+[camural.com](https://camural.com).
 
 ![A Windows desktop with three Camural camera windows docked in a column against the right-hand
 edge.](https://camural.com/img/hero-desktop.jpg)
@@ -74,6 +76,12 @@ installs it when Camural restarts.
 - Which of those raise a notification is set per camera, so plain motion can be off on the
   road-facing camera while people stay on. Audio alarms have a switch of their own, because turning
   off motion should never turn off the alert about a fire.
+- Listening to a camera, and holding a button to talk through a capable Protect camera's speaker.
+- With an optional local console sign-in, Replay plays the console's own recording around an
+  alert, Recordings plays any moment the console still holds, with its events marked on a strip of
+  time, and Search events asks the console for people, vehicles, plates or faces over the last 30
+  days. The same sign-in turns on face alerts and fills in alerts missed while the computer slept.
+- UniFi sensors and the alarm hub alert too: a door opening, a leak, smoke, a breach.
 - Alert history for the last 24 hours with the snapshots kept alongside, because both Windows and
   macOS drop banners while you are in a game or presenting, and history is then the only record.
 - Several Protect consoles at once, each camera routed to the console that owns it, so two sites
@@ -90,12 +98,13 @@ service so much as imports the licensing code.
 
 ## What it does not do
 
-- It does not record. No timeline, no playback, no stored video. Your console keeps doing all of
-  that, and Camural does not replace an NVR.
+- It does not record. Replay and Recordings play what your console recorded, fetched on request
+  and deleted when the window closes. Your console keeps the video, and Camural does not replace an
+  NVR.
 - It has no cloud side. No Camural account, no relay, no analytics, no licence server. Reaching your
   cameras from outside your network needs a VPN you set up yourself.
-- No two-way audio, and it will not answer your doorbell. It tells you the doorbell rang and shows
-  you who is there.
+- It will not answer your doorbell or record a call. It tells you the doorbell rang, shows you who
+  is there, and lets you talk if you press the button.
 - On Windows, camera windows and the wall pause over Remote Desktop, on purpose. Alerts keep
   working.
 - On Windows it conflicts with Wallpaper Engine and Lively. Two apps cannot own the wallpaper layer
@@ -140,7 +149,8 @@ The full walkthrough, with every window pictured, is the manual, for
 
 ## What it costs
 
-$14.99 in US dollars, once. One licence covers one person on every computer they own, Windows or Mac,
+$14.99 in US dollars, once. One licence covers every computer one person owns, Windows or Mac, or
+every computer at one business site,
 and it is verified offline against a key built into the app, so there is no activation server and
 nothing that can withdraw it later. Stripe is the merchant of record, so Stripe is what appears on
 your card statement, and it handles tax, invoices and refunds within 30 days.
